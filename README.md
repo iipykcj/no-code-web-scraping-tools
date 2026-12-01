@@ -214,6 +214,21 @@ Data exports to Excel, CSV, TXT, HTML, or databases (MySQL, MongoDB). ScrapeStor
 
 ***
 
+## [Firecrawl](https://www.firecrawl.dev/?utm_source=no-code-web-scraping-tools&utm_medium=integration)
+
+Web data API with a no-code Playground that searches, scrapes and crawls websites into clean Markdown or structured data.
+
+![Firecrawl Screenshot](image/firecrawl.webp)
+
+
+Firecrawl turns web pages into clean Markdown or structured JSON for apps and AI agents. Search looks up a query across the web and can return the full content of each result. Scrape reads a single URL, renders JavaScript, parses PDFs, and drops navigation, headers and footers so only the main content is left. Crawl follows links from a starting URL and returns each page in the same format, with limits you set for depth and page count. Map lists a site's URLs before you start a crawl.
+
+The [Playground](https://www.firecrawl.dev/playground?utm_source=no-code-web-scraping-tools&utm_medium=integration) runs the same requests in the browser with no code. Pick Search, Scrape, Map or Crawl, paste a query or URL, choose an output format such as Markdown or JSON, and run it. With the JSON format, you describe the fields you want in plain English, such as product names or prices, or pass a JSON schema. The response comes back with those fields filled in. The Get code button turns the request you just ran into an SDK snippet or a cURL call. The MCP server connects the same tools to Claude, Cursor and other AI assistants. You can start on the free plan.
+
+Firecrawl also runs [Firecrawl Alexandria](https://alexandria.firecrawl.dev/?utm_source=no-code-web-scraping-tools&utm_medium=integration), a data catalog for agents.
+
+***
+
 ## FAQ Common Questions
 
 **Can these tools scrape websites that require login credentials?**
